@@ -14,4 +14,3 @@ Advent of Code 2026, Java 25 toolchain + Gradle (Kotlin DSL).
 - Inputs are read at runtime from `inputs/` relative to the working directory (project root), so no rebuild is needed after pasting an input.
 - Never commit real `inputs/dayNN.txt` (gitignored). Commit `dayNN_sample.txt`.
 - Scaffolded tests are `@Disabled`; fill in the sample answers and remove it.
-- `Day01` is only an example; replace it with the real puzzle.
