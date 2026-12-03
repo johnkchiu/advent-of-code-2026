@@ -1,21 +1,17 @@
 # Agent Guidelines
 
-Advent of Code 2026 solutions in Java 25 with Gradle (Kotlin DSL).
+Advent of Code 2026, Java 25 toolchain + Gradle (Kotlin DSL).
 
 ## Commands
 
-```bash
-./gradlew test                          # run all tests
-./gradlew run --args "3"                # run day 3 with inputs/day03.txt
-./gradlew run --args "3 --sample"       # run day 3 with inputs/day03_sample.txt
-./gradlew newDay -Pday=3                # scaffold Day03, its test and input files
-```
+- `./gradlew test` (one class: `./gradlew test --tests aoc.days.Day03Test`)
+- `./gradlew run --args "3"` or `--args "3 --sample"`
+- `./gradlew newDay -Pday=3` scaffolds `Day03`, `Day03Test`, `inputs/day03.txt` and `inputs/day03_sample.txt`; it skips files that already exist
 
 ## Conventions
 
-- Each day is `src/main/java/aoc/days/DayNN.java` (zero-padded) implementing `aoc.Day`.
-- Days are found by reflection from the name; there is no registry to edit.
-- `part1`/`part2` take the raw input string and return the answer (`Object`).
-- Tests live in `src/test/java/aoc/days/DayNNTest.java` and assert the puzzle's sample answers.
-- Inputs are read from `inputs/` at runtime. Real inputs (`dayNN.txt`) are gitignored; never commit them. Sample files (`dayNN_sample.txt`) are committed.
-- Keep solutions simple; add shared helpers only when a second day needs them.
+- Days are `aoc.days.DayNN` (public, zero-padded, no-arg constructor) implementing `aoc.Day`. `Runner` loads them reflectively by name; there is no registry to edit.
+- Inputs are read at runtime from `inputs/` relative to the working directory (project root), so no rebuild is needed after pasting an input.
+- Never commit real `inputs/dayNN.txt` (gitignored). Commit `dayNN_sample.txt`.
+- Scaffolded tests are `@Disabled`; fill in the sample answers and remove it.
+- `Day01` is only an example; replace it with the real puzzle.
