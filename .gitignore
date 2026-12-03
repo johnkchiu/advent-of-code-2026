@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Puzzle inputs must not be committed (AoC request); samples are kept
+inputs/day[0-9][0-9].txt
