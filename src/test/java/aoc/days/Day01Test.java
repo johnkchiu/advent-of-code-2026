@@ -18,6 +18,6 @@ class Day01Test {
     @Test
     @Disabled("part 2 not unlocked yet")
     void part2() {
-        assertEquals(null, day.part2(sample));
+        assertEquals(193050, day.part2(sample));
     }
 }

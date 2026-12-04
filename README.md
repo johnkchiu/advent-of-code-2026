@@ -5,10 +5,11 @@ Java 25 + Gradle solutions for [Advent of Code 2026](https://adventofcode.com/20
 ## Usage
 
 ```bash
-./gradlew newDay -Pday=3             # scaffold a new day
-./gradlew test                       # run tests
-./gradlew run --args "3"             # run day 3 on inputs/day03.txt
-./gradlew run --args "3 --sample"    # run day 3 on inputs/day03_sample.txt
+./gradlew newDay -Pday=3                  # scaffold a new day
+./gradlew test                            # run all tests
+./gradlew test --tests aoc.days.Day03Test # run only day 3 tests
+./gradlew run --args "3"                  # run day 3 on inputs/day03.txt
+./gradlew run --args "3 --sample"         # run day 3 on inputs/day03_sample.txt
 ```
 
 Paste your puzzle input into `inputs/dayNN.txt` (gitignored). Sample inputs `inputs/dayNN_sample.txt` are committed.
