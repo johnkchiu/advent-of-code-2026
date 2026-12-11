@@ -1,10 +1,9 @@
 package aoc.days;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
 
 import aoc.Input;
-import org.junit.jupiter.api.Disabled;
-import org.junit.jupiter.api.Test;
 
 class Day01Test {
     private final Day01 day = new Day01();
@@ -16,7 +15,6 @@ class Day01Test {
     }
 
     @Test
-    @Disabled("part 2 not unlocked yet")
     void part2() {
         assertEquals(193050, day.part2(sample));
     }
